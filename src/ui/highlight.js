@@ -1,4 +1,4 @@
-// A deliberately tiny syntax highlighter (Kotlin, JS/JSX, TS, XML, bash).
+// A deliberately tiny syntax highlighter (Kotlin, JS/JSX, TS, XML, YAML, bash).
 // One regex finds comments, strings, keywords, numbers and JSX tags; every
 // piece is escaped before it is wrapped, so lesson code can't inject HTML.
 
@@ -12,6 +12,8 @@ const KEYWORDS = [
   // shell
   'cd',
 ];
+
+const HASH_COMMENTS = new Set(['bash', 'yaml', 'toml', 'properties']);
 
 const TOKEN = new RegExp(
   [
@@ -28,8 +30,8 @@ export function highlight(code, lang) {
   let out = '';
   let last = 0;
   for (const m of code.matchAll(TOKEN)) {
-    // '#' only starts a comment in bash
-    if (m[1] && m[1].startsWith('#') && lang !== 'bash') continue;
+    // '#' only starts a comment in shell-like and config languages
+    if (m[1] && m[1].startsWith('#') && !HASH_COMMENTS.has(lang)) continue;
     out += esc(code.slice(last, m.index));
     const cls = m[1] ? 'c' : m[2] ? 's' : m[3] ? 'tag' : m[4] ? 'k' : 'n';
     out += `<span class="tok-${cls}">${esc(m[0])}</span>`;
