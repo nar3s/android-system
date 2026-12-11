@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Under the Hood — Android &amp; React Native</title>
+    <meta name="claude:search" content="An interactive course on how Android and React Native work under the hood. You step through animated isometric diagrams, with an explanation card, a key idea and a code sample for each step, then take a short quiz per lesson. Covers app startup, the Activity lifecycle, the main thread, the React Native threads, JSI and Fabric, Flexbox, FlatList, navigation and shipping an APK. Clean, illustrated look with light and dark themes." />
+    <meta name="description" content="An interactive course: step through animated diagrams to learn how Android and React Native really work." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Apply a saved (or system) dark theme before the first paint, so the page never flashes light.
+      try {
+        var saved = JSON.parse(localStorage.getItem('arl:theme'));
+        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      } catch (e) {}
+    </script>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>This course is interactive and needs JavaScript. Please turn it on and reload.</noscript>
+  </body>
+</html>
