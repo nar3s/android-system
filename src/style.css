@@ -185,6 +185,7 @@ p code, li code, .why code {
 .folder { width: 14px; height: 14px; border-radius: 4px; border: 1.5px solid var(--outline); background: var(--t, var(--slate-t)); flex: none; display: inline-block; }
 .folder.c-green { background: var(--green-l); } .folder.c-cyan { background: var(--cyan-l); }
 .folder.c-violet { background: var(--violet-l); } .folder.c-amber { background: var(--amber-l); }
+.folder.c-rose { background: var(--rose-l); }
 .chapter ul { list-style: none; margin: 2px 0 8px 15px; padding: 0 0 0 10px; border-left: 1.5px solid var(--line); }
 .lesson-link {
   display: flex; align-items: center; gap: 8px;

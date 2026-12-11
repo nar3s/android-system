@@ -1,4 +1,4 @@
-// A deliberately tiny syntax highlighter (Kotlin, JS/JSX, TS, bash).
+// A deliberately tiny syntax highlighter (Kotlin, JS/JSX, TS, XML, bash).
 // One regex finds comments, strings, keywords, numbers and JSX tags; every
 // piece is escaped before it is wrapped, so lesson code can't inject HTML.
 
@@ -15,7 +15,7 @@ const KEYWORDS = [
 
 const TOKEN = new RegExp(
   [
-    String.raw`(\/\/[^\n]*|#[^\n]*|\{\/\*[\s\S]*?\*\/\})`, // 1 comments (// … , # … , {/* … */})
+    String.raw`(\/\/[^\n]*|#[^\n]*|\{\/\*[\s\S]*?\*\/\}|<!--[\s\S]*?-->)`, // 1 comments (// … , # … , {/* … */}, <!-- … -->)
     String.raw`("(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'|\x60(?:[^\x60\\]|\\.)*\x60)`, // 2 strings
     String.raw`(<\/?[A-Z][\w.]*|<\/?[a-z][\w.]*(?=[\s>/]))`, // 3 JSX tags
     String.raw`\b(${KEYWORDS.join('|')})\b`, // 4 keywords

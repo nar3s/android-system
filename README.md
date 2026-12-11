@@ -4,7 +4,7 @@ An interactive course you click through in the browser. Every concept is an
 animated isometric diagram you step through, with an explanation, a key idea,
 a code sample and a short quiz at the end of each lesson.
 
-**13 lessons in 4 chapters**
+**16 lessons in 5 chapters**
 
 | Chapter | Lessons |
 | --- | --- |
@@ -12,6 +12,7 @@ a code sample and a short quiz at the end of each lesson.
 | 2. React Native Internals | The Threads of an RN App · The Bridge vs the New Architecture · From JSX to Android Views |
 | 3. Building UIs | Flexbox Layout · State and Re-renders · Long Lists with FlatList |
 | 4. Real Apps | Navigation Stacks and Tabs · Fetching and Storing Data · Building and Shipping an APK |
+| 5. Security | The App Sandbox and Permissions · Securing Network Traffic · Secrets, Bundles and Deep Links |
 
 Plain JavaScript, no framework. The only dependency is [Vite](https://vite.dev) for the dev server and build.
 
@@ -103,7 +104,7 @@ A lesson is an object in one of the chapter files:
       title: 'The app asks for data',
       body: ['Paragraph one. `inline code` works.', 'Paragraph two.'],
       idea: 'The one-sentence takeaway.',             // optional
-      code: { lang: 'kotlin', text: '…' },           // optional: kotlin, js, jsx, ts, bash
+      code: { lang: 'kotlin', text: '…' },           // optional: kotlin, js, jsx, ts, xml, bash
       stats: [{ label: 'Latency', value: '120 ms', tone: 'bad' }],   // optional chips
 
       show: ['db'], hide: [],        // cumulative: stays shown in later steps

@@ -5,8 +5,9 @@ import android from './01-android-basics.js';
 import rn from './02-rn-internals.js';
 import ui from './03-building-uis.js';
 import realApps from './04-real-apps.js';
+import security from './05-security.js';
 
-export const chapters = [android, rn, ui, realApps];
+export const chapters = [android, rn, ui, realApps, security];
 
 // A flat list is handy for "next lesson" and lookups by id.
 export const lessons = chapters.flatMap((chapter, ci) =>
