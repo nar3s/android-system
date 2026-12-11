@@ -4,17 +4,21 @@ An interactive course you click through in the browser. Every concept is an
 animated isometric diagram you step through, with an explanation, a key idea,
 a code sample and a short quiz at the end of each lesson.
 
-**27 lessons in 7 chapters**
+**49 lessons in 11 chapters**
 
 | Chapter | Lessons |
 | --- | --- |
-| 1. Android Basics | From Tap to Running App · The Activity Lifecycle · Intents · The Main Thread and Jank |
-| 2. React Native Internals | The Threads of an RN App · The Bridge vs the New Architecture · From JSX to Android Views |
+| 1. Android Basics | From Tap to Running App · The Activity Lifecycle · Intents: Messages Between Screens · The Main Thread and Jank |
+| 2. React Native Internals | The Threads of a React Native App · The Bridge vs the New Architecture · From JSX to Android Views |
 | 3. Building UIs | Flexbox Layout · State and Re-renders · Long Lists with FlatList |
 | 4. Real Apps | Navigation Stacks and Tabs · Fetching and Storing Data · Building and Shipping an APK |
 | 5. Security | The App Sandbox and Permissions · Securing Network Traffic · Secrets, Bundles and Deep Links |
-| 6. Build Tools | Gradle · Build Types, Flavors and Variants · Metro and Babel · Shrinking, Obfuscation and Signing · CI and EAS |
-| 7. Performance & Reliability | Startup · Jank with Perfetto · Memory and Leaks · ANRs · Background Work and Battery · React Native Performance |
+| 6. Build Tools | Gradle: How Android Apps Are Built · Build Types, Flavors and Variants · Metro and Babel: the JS Toolchain · Shrinking, Obfuscation and Signing · Automating Builds: CI and EAS |
+| 7. Performance & Reliability | Measuring and Speeding Up Startup · Finding Jank with Perfetto · Memory, Leaks and the Low-Memory Killer · ANRs: Why They Happen and How to Fix Them · Background Work and Battery · React Native Performance |
+| 8. Kotlin Coroutines & Flow | Suspend Functions and Dispatchers · Structured Concurrency and Cancellation · Cold Flows and Operators · Hot Flows: StateFlow and SharedFlow · Collecting Flows Safely in the UI |
+| 9. Compose & App Architecture | Composition and Recomposition · State, Hoisting and Side Effects · Stability and Skipping · App Architecture: Layers and UDF · Dependency Injection with Hilt · Modularisation |
+| 10. Data, Offline & Testing | Room in Depth · Offline-First and Sync · Paging 3: Endless Lists · A Testing Strategy That Works · Testing Coroutines, Flows and UI |
+| 11. Mobile System Design | How to Approach a Mobile System Design · Realtime: Polling, SSE, WebSockets and Push · Design: An Infinite News Feed · Design: An Offline-Capable Chat App · Design: An Image-Loading Pipeline · Design: A Reliable File Uploader |
 
 Plain JavaScript, no framework. The only dependency is [Vite](https://vite.dev) for the dev server and build.
 
