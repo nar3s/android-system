@@ -4,7 +4,7 @@ An interactive course you click through in the browser. Every concept is an
 animated isometric diagram you step through, with an explanation, a key idea,
 a code sample and a short quiz at the end of each lesson.
 
-**21 lessons in 6 chapters**
+**27 lessons in 7 chapters**
 
 | Chapter | Lessons |
 | --- | --- |
@@ -14,6 +14,7 @@ a code sample and a short quiz at the end of each lesson.
 | 4. Real Apps | Navigation Stacks and Tabs · Fetching and Storing Data · Building and Shipping an APK |
 | 5. Security | The App Sandbox and Permissions · Securing Network Traffic · Secrets, Bundles and Deep Links |
 | 6. Build Tools | Gradle · Build Types, Flavors and Variants · Metro and Babel · Shrinking, Obfuscation and Signing · CI and EAS |
+| 7. Performance & Reliability | Startup · Jank with Perfetto · Memory and Leaks · ANRs · Background Work and Battery · React Native Performance |
 
 Plain JavaScript, no framework. The only dependency is [Vite](https://vite.dev) for the dev server and build.
 
